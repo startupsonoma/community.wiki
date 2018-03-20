@@ -1,1 +1,1 @@
-Startup Sonoma's Cowork and Coffee
+Startup Sonoma's Cowork and Coffee is a weekly event at Acre Coffee in Downtown Santa Rosa where entrepreneurs can gather to work on their ideas, projects and collaborate while drinking some delicious coffee. Spend time with like minded entrepreneurs to get your stuff off the ground.
